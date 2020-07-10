@@ -6,7 +6,7 @@
 - Click on Locations from the menu bar.
 - Now click on the Create button and create a new location.
 
-### 2.Create new User
+### 2. Create new User
 - Go to web interface - URL https://app.avniproject.org/ 
 - Login with your userid and password.
 - Go to [Admin](https://app.avniproject.org/#/admin/).
@@ -14,7 +14,7 @@
 - Now click on the Create button and create a new user.
 - If the catchment is not created already for the user please create the catchment first.
 
-### 3.Create new Catchment - 
+### 3. Create new Catchment - 
 - Go to web interface - URL https://app.avniproject.org/ 
 - Login with your userid and password.
 - Go to [Admin](https://app.avniproject.org/#/admin/).
@@ -37,7 +37,7 @@
 - Click the button CHOOSE FILE and choose the file from your computer.
 - And then upload the file by clicking on the UPLOAD button.
 
-### 5.Upload bulk users - 
+### 5. Upload bulk users - 
 - Go to the web interface - URL https://app.avniproject.org/ 
 - Log in with your user id and password.
 - Go to [Admin](https://app.avniproject.org/#/admin/).
@@ -52,7 +52,7 @@
 - Click the button CHOOSE FILE and choose the file from your computer.
 - And then upload the file by clicking on UPLOAD button.
 
-### 6.Add a new Scheme with eligibility criteria-
+### 6. Add a new Scheme with eligibility criteria-
 - Check this Video - https://drive.google.com/file/d/1KODHEu84NyA5-nUcOVi5lU84vLBHORiP/view?usp=sharing
 Or follow the steps given below.
 - Go to the web interface - URL https://app.avniproject.org/ 
@@ -65,7 +65,15 @@ Or follow the steps given below.
 - Refer the following table for the key-value - 
 
 | Eligibility Factor| Key used in the scheme Concept | Possible Values |
-|
+|-------------------|--------------------------------|-----------------|
+| Frequency | recurring | yes/no |
+| Local ID | eligibility_criteria_local_id_required | yes/no |
+| Gender | eligibility_criteria_gender | All possible answers for gender |
+| Age | eligibility_criteria_age_minimum | > age value|
+| Age | eligibility_criteria_age_maximum | < age value|
+| Marital Status |eligibility_criteria_marital_status | All possible answers of Marital status|
+| Aadhar Card | eligibility_criteria_aadhar_card_required | yes/no|
+| Bank Account | eligibility_criteria_bank_account_required | yes/no |
 
 - From the table add the key values that are applicable for the scheme and Press the Save Button.
 - When user adds any new scheme we need to add the new scheme in four existing concepts (Coded type concepts) related to the social security schemes (Enroll Scheme, Register Scheme, Scheme, Update Scheme).
